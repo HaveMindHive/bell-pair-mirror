@@ -1,5 +1,8 @@
 # bell-pair-mirror
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614712.svg)](https://doi.org/10.5281/zenodo.24614712)
+
+
 Bell's theorem with every assumption named, kernel-checked in Lean 4, and a deterministic, local model built from Turaq Rayn-McLean's observer/operator geometry that reproduces the quantum singlet exactly, with no sign or weight put in by hand.
 
 ## Results (Lean 4 + Mathlib; no `sorry`, no `native_decide`; axioms `propext`, `Classical.choice`, `Quot.sound` only)
